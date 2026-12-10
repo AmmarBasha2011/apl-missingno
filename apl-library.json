@@ -3,7 +3,7 @@
  "package": "missingno",
  "version": "1.0.0",
  "title": "مكتبة missingno للغة APL",
- "description": "مكتبة missingno للغة APL. كلمات عربية للغة APL تلف حزمة missingno.",
+ "description": "عرض البيانات الناقصة بصريًا بأسماء عربية: المصفوفات والشجرات والرسوم.",
  "entry": "missingno_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
